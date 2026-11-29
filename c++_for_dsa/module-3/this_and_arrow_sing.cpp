@@ -1,0 +1,29 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+class Student {
+  public:
+  int roll;
+  int cls;
+  double gpa;
+
+  Student(int r,int c, double g){
+roll=r;
+cls=c;
+gpa=g;
+  }
+};
+
+int main(){
+ 
+Student rahim(47,5,3.2);
+
+
+Student sumon(2,4,3.2);
+// sumon.cls=5;
+// sumon.roll=2;
+// sumon.gpa=3.2;
+
+return 0;
+  
+}
