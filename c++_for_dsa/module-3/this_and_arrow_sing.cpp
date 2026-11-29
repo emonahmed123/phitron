@@ -8,9 +8,9 @@ class Student {
   double gpa;
 
   Student(int r,int c, double g){
-roll=r;
-cls=c;
-gpa=g;
+this->roll=r;
+this->cls=c;
+this->gpa=g;
   }
 };
 
