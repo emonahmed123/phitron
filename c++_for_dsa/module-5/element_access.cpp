@@ -2,7 +2,11 @@
 using namespace std;
 
 int main(){
- st
+ string s;
+ cin >> s;
+ cout << s.at(0)<<endl;
+ cout << s.back()<<endl;
+ cout << s.front()<<endl;
 return 0;
   
 }
