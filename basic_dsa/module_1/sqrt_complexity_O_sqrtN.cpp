@@ -6,8 +6,13 @@ int main(){
   cin >> n;
 
  
+  // for(int i = 1; i <= sqrt(n); i++){
+  //  cout << i << " ";
+  // }
   for(int i = 1; i <= sqrt(n); i++){
-   cout << i << " ";
+   if(n % i == 0){
+      cout << i << " " << n/i << " ";
+   }
   }
 return 0;
   
