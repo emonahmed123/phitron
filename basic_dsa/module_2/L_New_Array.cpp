@@ -3,8 +3,8 @@ using namespace std;
 
 vector<int> concat(const vector<int>& A, const vector<int>& B) {
     vector<int> C;
-    C.insert(C.end(), B.begin(), B.end());
     C.insert(C.end(), A.begin(), A.end());
+    C.insert(C.end(), B.begin(), B.end());
     return C;
 }
 
