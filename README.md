@@ -2,7 +2,7 @@
 
 This repo is where I keep my practice code from the **[CSE Fundamentals with Phitron](https://phitron.io/)** course.
 
-Phitron is an online program that covers the core of Computer Science and Engineering: programming, problem solving, data structures and algorithms. I started from zero with **C**, and I'm now moving on to **C++ for DSA**. I push every program I write here to track my progress.
+Phitron is an online program that covers the core of Computer Science and Engineering: programming, problem solving, data structures and algorithms. I started from zero with **C**, finished **C++ for DSA**, and I'm now learning **Basic Data Structures and Algorithms**. I push every program I write here to track my progress.
 
 ## What's in this repo
 
@@ -29,9 +29,25 @@ Phitron is an online program that covers the core of Computer Science and Engine
 
 ### C++ for DSA
 
-| Folder                                         | Topic                    | Files                                                                                                                                                                |
-| ---------------------------------------------- | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [c++_for_dsa/module-1/](c++_for_dsa/module-1/) | C++ basics: input/output | `test.cpp` (Hello World), `print.cpp` (`cout`), `input.cpp` (`cin`), `EoF.cpp` (read until end of file), `setprecision.cpp` (`fixed`, `setprecision`), `if_else.cpp` |
+| Folder                                         | Topic                                      | Files                                                                                                                                                                                                   |
+| ---------------------------------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [c++_for_dsa/module-1/](c++_for_dsa/module-1/) | C++ basics: input/output and conditions    | `test.cpp` (Hello World), `print.cpp` (`cout`), `input.cpp` (`cin`), `EoF.cpp` (read until end of file), `setprecision.cpp`, `if_else.cpp`, `ternary.cpp`, `switch.cpp`, `min_max_swap.cpp`, `string.cpp` |
+| [c++_for_dsa/module-2/](c++_for_dsa/module-2/) | Dynamic memory                             | `Dynamic_variable.cpp`, `Dynamic_arry.cpp`, `dynamic_array_size_increase.cpp`, `return_dynamic_array.cpp`, `C_Simple_Calculator.cpp`, `F_Reversing.cpp`, `M_Capital_or_Small_or_Digit.cpp`              |
+| [c++_for_dsa/module-3/](c++_for_dsa/module-3/) | Classes, objects and sorting               | `class_and_object.cpp`, `constructor.cpp`, `this_and_arrow_sing.cpp`, `dynamic.cpp`, `need_dynamic_obj.cpp`, `object_retrun_from_fun.cpp`, `sorting.cpp`, `Choose_Three.cpp`, `Monkey.cpp` and more      |
+| [c++_for_dsa/module-5/](c++_for_dsa/module-5/) | C++ `string`                               | `string.cpp`, `string_capacity.cpp`, `element_access.cpp`, `iterators.cpp`, `string_modifires.cpp`, `string_input_with_space.cpp`, `string_streaming.cpp`                                                |
+| [c++_for_dsa/module-6/](c++_for_dsa/module-6/) | String functions and member functions      | `string_constructor.cpp`, `sort_string.cpp`, `rever_fun.cpp`, `range_base_for_loop.cpp`, `function_insde_class.cpp`, `dynamic_object_copy.cpp`, `A_Lucky.cpp`, `I_Palindrome.cpp` and more             |
+| [c++_for_dsa/module-7/](c++_for_dsa/module-7/) | Array of objects and practice problems     | `array_of_object.cpp`, `Find_Jessica.cpp`, `G_Even_Hate_Odd.cpp`, `Replace_Word.cpp`, `Reverse_It.cpp`, `Sort_It.cpp`, `Sort_It_Again.cpp`                                                              |
+
+### Basic Data Structures and Algorithms
+
+| Folder                                     | Topic                                   | Files                                                                                                                                                                             |
+| ------------------------------------------ | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [basic_dsa/module_1/](basic_dsa/module_1/) | Time complexity                         | `Linear_complexity_o_n.cpp`, `logarithmic_complexity_O_logN.cpp`, `sqrt_complexity_O_sqrtN.cpp`, `Linearithmic_complexity_O_NlogN.cpp`, `Quadratic_complexity_o_NxN.cpp`, `sum.cpp` |
+| [basic_dsa/module_2/](basic_dsa/module_2/) | STL `vector` and binary search          | `vector_initialition.cpp`, `capacity.cpp`, `element_access.cpp`, `vector_modfiers.cpp`, `binary_Search.cpp`, `L_New_Array.cpp`, `F_Reversing.cpp`, `D_Counting_Elements.cpp`        |
+| [basic_dsa/module-3/](basic_dsa/module-3/) | Singly linked list basics               | `creating_node.cpp`, `Dynamic_node.cpp`, `linked_list.cpp`, `print_link_list.cpp`, `Duplicate.cpp`, `Insert_it.cpp`, `Sorted.cpp`, `Printing_X.cpp`                                |
+| [basic_dsa/module-5/](basic_dsa/module-5/) | Linked list insertion                   | `refference_of_aponiter.cpp`, `inset_at_head.cpp`, `insert_at_tail.cpp`, `insert_at_any.cpp`                                                                                       |
+| [basic_dsa/module-6/](basic_dsa/module-6/) | Linked list input, deletion and reverse | `linked_list_input.cpp`, `linked_list_reverse_printing.cpp` (recursion), `delete_at_head.cpp`, `delete_at_any.cpp`                                                                 |
+| [basic_dsa/module-7/](basic_dsa/module-7/) | Doubly linked list                      | `Doubly_linked_list.cpp` (forward and backward printing), `insert_at_head.cpp`, `insert_at_tail.cpp`                                                                               |
 
 I'll add more folders as the course goes on.
 
@@ -47,9 +63,9 @@ I'll add more folders as the course goes on.
 - [x] Pointers
 - [x] 2D arrays
 - [x] Problem solving practice
-- [ ] C++ for DSA (in progress)
-- [ ] Data structures
-- [ ] Algorithms
+- [x] C++ for DSA
+- [ ] Basic data structures and algorithms (in progress): complexity, vectors, linked lists
+- [ ] More data structures and algorithms
 - [ ] Object-oriented programming
 - [ ] Databases
 
@@ -65,6 +81,10 @@ gcc module02/arithmetic.c -o arithmetic
 # C++
 g++ c++_for_dsa/module-1/print.cpp -o print
 ./print
+
+# Basic DSA
+g++ basic_dsa/module-7/insert_at_tail.cpp -o insert_at_tail
+./insert_at_tail
 ```
 
 The `.gitignore` keeps compiled `.exe` files out of the repo.
