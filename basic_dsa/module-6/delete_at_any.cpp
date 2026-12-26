@@ -53,7 +53,7 @@ int main()
   {
     insert_tail(head, tail, val);
   }
-  delete_at_head(head, 1);
+  delete_at_any(head, 1);
   Node *tmp = head;
   while (tmp != NULL)
   {
